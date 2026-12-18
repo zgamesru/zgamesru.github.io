@@ -1,0 +1,26 @@
+{
+  "name": "Синева — игра в разработке от ZGames",
+  "short_name": "Синева",
+  "description": "Атмосферное 2D-приключение о памяти, доме и цвете, который возвращается. Игра в разработке.",
+  "lang": "ru",
+  "dir": "ltr",
+  "start_url": "/sineva/",
+  "scope": "/sineva/",
+  "display": "standalone",
+  "background_color": "#06111a",
+  "theme_color": "#06111a",
+  "icons": [
+    {
+      "src": "/sineva/assets/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/sineva/assets/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}

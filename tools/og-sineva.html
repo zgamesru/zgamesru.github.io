@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <title>Синева OG</title>
+  <style>
+    @font-face { font-family: "Cormorant Garamond"; src: url("../sineva/assets/fonts/cormorant-600-cyr.woff2") format("woff2"); font-weight: 600; font-style: normal; }
+    @font-face { font-family: "Cormorant Garamond"; src: url("../sineva/assets/fonts/cormorant-600-ital-cyr.woff2") format("woff2"); font-weight: 600; font-style: italic; }
+    @font-face { font-family: "Golos Text"; src: url("../sineva/assets/fonts/golos-500.woff2") format("woff2"); font-weight: 500; }
+    @font-face { font-family: "Golos Text"; src: url("../sineva/assets/fonts/golos-600.woff2") format("woff2"); font-weight: 600; }
+    @font-face { font-family: "Oswald"; src: url("../sineva/assets/fonts/oswald-600.woff2") format("woff2"); font-weight: 600; }
+    * { box-sizing: border-box; }
+    html, body { width: 1200px; height: 630px; margin: 0; overflow: hidden; }
+    body {
+      position: relative;
+      background:
+        radial-gradient(70% 85% at 82% 45%, rgba(69, 153, 186, .48), transparent 68%),
+        radial-gradient(55% 65% at 5% 100%, rgba(24, 69, 92, .65), transparent 72%),
+        #06111a;
+      color: #eef4f2;
+      font-family: "Golos Text", Arial, sans-serif;
+    }
+    .fog { position: absolute; border-radius: 50%; filter: blur(100px); }
+    .fog--1 { width: 600px; height: 500px; left: -240px; top: -230px; background: #236582; opacity: .5; }
+    .fog--2 { width: 460px; height: 460px; right: -160px; bottom: -220px; background: #2d7f9f; opacity: .38; }
+    .content { position: absolute; inset: 0; padding: 48px 64px 42px; display: flex; flex-direction: column; }
+    .top { display: flex; align-items: center; gap: 12px; width: max-content; }
+    .top img { width: 46px; height: 45px; border-radius: 50%; object-fit: contain; }
+    .top-name { font-family: "Oswald", sans-serif; font-weight: 600; font-size: 27px; line-height: 1; letter-spacing: .02em; text-transform: uppercase; }
+    .top-name b { color: #a2e5ff; }
+    .top-sub { display: block; margin-top: 4px; font-size: 8px; font-weight: 600; letter-spacing: .26em; text-transform: uppercase; color: #708894; }
+    .main { display: flex; align-items: center; flex: 1; gap: 28px; }
+    .copy { flex: 1; min-width: 0; padding-bottom: 6px; }
+    .kicker { display: flex; align-items: center; gap: 9px; margin: 0 0 8px; font-size: 10.5px; font-weight: 600; letter-spacing: .18em; text-transform: uppercase; color: #9ab0bc; }
+    .kicker::before { content: ""; width: 26px; height: 1px; background: #a2e5ff; }
+    h1 { margin: 0 0 4px -6px; font-family: "Cormorant Garamond", Georgia, serif; font-weight: 600; font-size: 176px; line-height: .84; letter-spacing: -.018em; color: #eef4f2; }
+    .tagline { max-width: 520px; margin: 0 0 22px; font-family: "Cormorant Garamond", Georgia, serif; font-style: italic; font-weight: 600; font-size: 36px; line-height: 1.13; color: #eef4f2; }
+    .meta { display: flex; align-items: center; flex-wrap: wrap; gap: 11px; }
+    .pill { display: inline-flex; align-items: center; gap: 7px; padding: 8px 13px; border: 1px solid rgba(162,229,255,.34); border-radius: 999px; background: rgba(7,22,34,.56); font-size: 9.5px; font-weight: 600; letter-spacing: .13em; text-transform: uppercase; color: #c9f1ff; white-space: nowrap; }
+    .pill i { width: 6px; height: 6px; border-radius: 50%; background: #a2e5ff; }
+    .note { font-size: 11px; font-weight: 500; letter-spacing: .035em; color: #708894; }
+    .art { position: relative; width: 470px; height: 470px; flex: 0 0 auto; margin-right: 10px; }
+    .halo { position: absolute; inset: -20px; border-radius: 50%; background: radial-gradient(circle, rgba(97,198,233,.54), rgba(36,103,130,.12) 58%, transparent 72%); filter: blur(34px); }
+    .cover { position: absolute; inset: 0; overflow: hidden; border-radius: 34px; border: 1px solid rgba(181,226,245,.28); background: #0a1a29; box-shadow: 0 40px 100px rgba(0,0,0,.58); transform: rotate(2.5deg); }
+    .cover img { display: block; width: 100%; height: 100%; object-fit: cover; }
+    .badge { position: absolute; left: -8px; bottom: 6px; z-index: 3; display: flex; flex-direction: column; gap: 2px; padding: 11px 15px; border: 1px solid rgba(192,226,240,.26); border-radius: 14px; background: rgba(4,14,23,.86); box-shadow: 0 20px 50px rgba(0,0,0,.4); transform: rotate(-3deg); }
+    .badge span { font-family: "Oswald", sans-serif; font-size: 8px; font-weight: 600; letter-spacing: .15em; text-transform: uppercase; color: #9ab0bc; }
+    .badge strong { font-family: "Cormorant Garamond", Georgia, serif; font-size: 23px; font-weight: 600; line-height: 1.05; color: #eef4f2; }
+    .url { display: flex; align-items: center; justify-content: space-between; gap: 20px; font-size: 10.5px; font-weight: 600; letter-spacing: .13em; text-transform: uppercase; color: #708894; }
+    .url b { color: #a2e5ff; font-weight: 600; }
+  </style>
+</head>
+<body>
+  <div class="fog fog--1"></div>
+  <div class="fog fog--2"></div>
+  <div class="content">
+    <div class="top">
+      <img src="../sineva/assets/zgames-mark.webp" alt="">
+      <div><div class="top-name"><b>Z</b>Games</div><span class="top-sub">game studio</span></div>
+    </div>
+    <div class="main">
+      <div class="copy">
+        <p class="kicker">2D-исследование · игра в разработке</p>
+        <h1>Синева</h1>
+        <p class="tagline">Тихая история о памяти, доме и цвете, который возвращается.</p>
+        <div class="meta">
+          <span class="pill"><i></i>В разработке</span>
+          <span class="note">Android · ZGames</span>
+        </div>
+      </div>
+      <div class="art">
+        <span class="halo"></span>
+        <div class="cover"><img src="../sineva/assets/cover.webp" alt="Синева"></div>
+        <div class="badge"><span>Глава 01</span><strong>Свет в окнах</strong></div>
+      </div>
+    </div>
+    <div class="url"><span><b>zgamesru.github.io/sineva</b></span><span>ZGames · игры для Android</span></div>
+  </div>
+</body>
+</html>
