@@ -286,7 +286,8 @@
           <svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true"><path d="M12.5 4L6 10l6.5 6" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
         </button>
         <div class="s-lightbox__frame">
-          <img id="sLightboxImg" src="assets/screens/pond-lanterns.webp" width="1280" height="720" alt="">
+          <!-- src подставляется из data-shot при открытии; пока галерея скрыта, кадр не загружается. -->
+          <img id="sLightboxImg" width="1280" height="720" alt="">
         </div>
         <button class="s-lightbox__nav s-lightbox__nav--next" id="sLightboxNext" type="button" aria-label="Следующий кадр">
           <svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true"><path d="M7.5 4L14 10l-6.5 6" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
