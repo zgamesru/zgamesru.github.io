@@ -69,11 +69,12 @@ def make_ico(src: Path, dst: Path) -> None:
 def main() -> None:
     ensure_dirs()
 
-    # --- ZGames: основная эмблема и «игровой мир в круге» ---
-    emblem_src = LOGOS / "Металлическая эмблема Z GAMES-2.png"
+    # --- ZGames: единый логотип «Игровой мир в круге» (много миров) ---
+    # Используется везде: шапка, подвал, документы, 404, иконки, манифест, OG,
+    # а также знак студии на странице «Синевы». Металлическая эмблема в архив.
     world_src = LOGOS / "Логотип Z Games_ игровой мир в круге-1.png"
 
-    with Image.open(emblem_src) as im:
+    with Image.open(world_src) as im:
         save_webp(im.resize((80, round(im.height * 80 / im.width)), Image.Resampling.LANCZOS), BRAND / "emblem-80.webp", 88)
         save_webp(im.resize((680, round(im.height * 680 / im.width)), Image.Resampling.LANCZOS), BRAND / "emblem.webp", 88)
     with Image.open(world_src) as im:
@@ -83,10 +84,10 @@ def main() -> None:
     shutil.copy2(BRAND / "emblem-80.webp", SIN / "zgames-mark.webp")
 
     # Квадратные иконки из эмблемы (небольшая центральная обрезка, без искажений).
-    square_icon(emblem_src, 512, BRAND / "icon-512.png")
-    square_icon(emblem_src, 192, BRAND / "icon-192.png")
-    square_icon(emblem_src, 180, BRAND / "apple-touch-icon.png")
-    square_icon(emblem_src, 32, BRAND / "favicon-32.png")
+    square_icon(world_src, 512, BRAND / "icon-512.png")
+    square_icon(world_src, 192, BRAND / "icon-192.png")
+    square_icon(world_src, 180, BRAND / "apple-touch-icon.png")
+    square_icon(world_src, 32, BRAND / "favicon-32.png")
     make_ico(BRAND / "icon-192.png", BRAND / "favicon.ico")
 
     # --- Safe Zone Runner: обложка, широкий герой, иконка ---
@@ -94,11 +95,10 @@ def main() -> None:
     resize_width(SZ / "backdrops" / "hero-sky.jpg", SAFE / "hero.webp", 1400, 84)
     resize_width(SZ / "icon.png", SAFE / "icon.webp", 180, 88)
 
-    # --- Синева: обложка, кадры, иконки ---
+    # --- Синева: обложка, скрытые кадры (на будущее), иконки ---
     resize_width(SINEVA / "cover.png", SIN / "cover.webp", 1000, 86)
     resize_width(SINEVA / "cover.png", SIN_ROOT / "cover.webp", 1000, 86)
     resize_width(SINEVA / "pond-lanterns.png", SIN / "screens" / "pond-lanterns.webp", 1280, 88)
-    resize_width(SINEVA / "pond-lanterns.png", SIN_ROOT / "pond.webp", 1280, 88)
     resize_width(SINEVA / "homeground.png", SIN / "screens" / "homeground.webp", 1280, 88)
     resize_width(SINEVA / "finale.png", SIN / "screens" / "finale.webp", 1280, 86)
     resize_width(SINEVA / "kitchen.png", SIN / "screens" / "kitchen.webp", 640, 88)

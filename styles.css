@@ -200,7 +200,7 @@ ul {
 
 .brand-mark {
   width: 48px;
-  height: 47px;
+  height: 48px;
   object-fit: contain;
   border-radius: 50%;
   filter: drop-shadow(0 0 18px rgba(255, 141, 69, 0.18));
@@ -429,6 +429,10 @@ ul {
 }
 
 .mobile-nav__foot a {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  width: fit-content;
   color: var(--paper);
   font-weight: 600;
   font-size: 17px;
@@ -1232,7 +1236,8 @@ ul {
 }
 
 .game--sineva .game-stage__img {
-  object-position: center 46%;
+  /* Логотип-обложка: показываем название вверху, не обрезая его бейджем. */
+  object-position: center top;
 }
 
 .game-stage:hover .game-stage__img,
@@ -2025,7 +2030,7 @@ ul {
 
 .not-found__emblem {
   width: 100px;
-  height: 98px;
+  height: 100px;
   object-fit: contain;
   margin-bottom: 24px;
   border-radius: 50%;
@@ -2244,7 +2249,7 @@ ul {
 
   .brand-mark {
     width: 42px;
-    height: 41px;
+    height: 42px;
   }
 
   .brand-name {
@@ -2595,7 +2600,7 @@ ul {
 
   .doc-header .brand-mark {
     width: 40px;
-    height: 39px;
+    height: 40px;
   }
 
   .doc-back-link {

@@ -282,7 +282,7 @@ ul {
 
 .s-brand img {
   width: 47px;
-  height: 46px;
+  height: 47px;
   object-fit: contain;
   border-radius: 50%;
   filter: drop-shadow(0 0 18px rgba(105, 201, 235, 0.2));
@@ -933,6 +933,10 @@ ul {
   background: linear-gradient(180deg, rgba(4, 12, 20, 0.34), rgba(4, 12, 20, 0.1));
 }
 
+.s-shots[hidden] {
+  display: none;
+}
+
 .s-head--row {
   display: flex;
   align-items: flex-end;
@@ -1141,6 +1145,43 @@ kbd {
   margin-top: 28px;
 }
 
+.s-mail-status {
+  display: inline-flex;
+  align-items: flex-start;
+  gap: 8px;
+  max-width: 100%;
+  margin: 15px 0 0;
+  padding: 10px 13px;
+  border: 1px solid rgba(162, 229, 255, 0.3);
+  border-radius: 12px;
+  background: rgba(8, 27, 42, 0.74);
+  font-size: 13px;
+  font-weight: 500;
+  line-height: 1.5;
+  color: var(--s-paper-dim);
+  overflow-wrap: anywhere;
+}
+
+.s-mail-status::before {
+  content: "✓";
+  flex: 0 0 auto;
+  font-weight: 600;
+  color: var(--s-ice);
+}
+
+.s-mail-status[hidden] {
+  display: none;
+}
+
+.s-mail-status.is-error {
+  border-color: rgba(255, 180, 150, 0.38);
+}
+
+.s-mail-status.is-error::before {
+  content: "!";
+  color: var(--s-warm);
+}
+
 .s-progress-card {
   position: relative;
   overflow: hidden;
@@ -1246,6 +1287,30 @@ kbd {
   font-size: 14px;
   line-height: 1.6;
   color: var(--s-muted);
+}
+
+.s-footer__socials {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 18px;
+  margin-top: 14px;
+}
+
+.s-footer__socials a {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.07em;
+  line-height: 1.4;
+  text-transform: uppercase;
+  color: var(--s-paper-dim);
+  transition: color 0.25s ease;
+}
+
+.s-footer__socials a:hover {
+  color: var(--s-ice);
 }
 
 .s-footer__nav {
@@ -1626,6 +1691,17 @@ kbd {
    Адаптив
    ========================================================================== */
 
+@media (min-width: 1360px) {
+  /* Три действия статуса помещаются в одну строку на десктопе. */
+  .s-status__actions {
+    gap: 9px;
+  }
+
+  .s-status__actions .s-btn {
+    padding-inline: 13px;
+  }
+}
+
 @media (max-width: 1120px) {
   .s-float {
     display: none;
@@ -1761,7 +1837,7 @@ kbd {
 
   .s-brand img {
     width: 41px;
-    height: 40px;
+    height: 41px;
   }
 
   .s-brand__text strong {
@@ -1991,6 +2067,12 @@ kbd {
   .s-status__actions {
     margin-top: 22px;
     gap: 9px;
+  }
+
+  .s-mail-status {
+    margin-top: 12px;
+    padding: 9px 11px;
+    font-size: 12px;
   }
 
   .s-status__actions .s-btn {

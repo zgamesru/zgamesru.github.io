@@ -1,4 +1,4 @@
-/* Синева — заглушка сайта: лёгкие интеракции и галерея кадров. */
+/* Синева — заглушка сайта: лёгкие интеракции, помощь с почтой и галерея (скрыта). */
 (function () {
   "use strict";
 
@@ -47,6 +47,69 @@
     );
     revealNodes.forEach(function (node) {
       revealObserver.observe(node);
+    });
+  }
+
+  /* ------------------------------------------- «Написать разработчику» */
+  // На компьютере копируем адрес и показываем подтверждение (если почтовая
+  // программа не настроена, mailto молча ничего не делает). На телефоне
+  // дополнительно оставляем обычное поведение ссылки — открываем почту.
+  function legacyCopy(value) {
+    var area = document.createElement("textarea");
+    area.value = value;
+    area.setAttribute("readonly", "");
+    area.style.position = "fixed";
+    area.style.opacity = "0";
+    document.body.appendChild(area);
+    area.select();
+    var ok = false;
+    try {
+      ok = document.execCommand("copy");
+    } catch (error) {
+      ok = false;
+    }
+    document.body.removeChild(area);
+    return ok;
+  }
+
+  function copyText(value) {
+    if (navigator.clipboard && window.isSecureContext) {
+      return navigator.clipboard.writeText(value).then(
+        function () {
+          return true;
+        },
+        function () {
+          return legacyCopy(value);
+        }
+      );
+    }
+    return Promise.resolve(legacyCopy(value));
+  }
+
+  var mailLink = document.querySelector("[data-mailto]");
+  var mailStatus = document.getElementById("sMailStatus");
+  if (mailLink && mailStatus) {
+    var mailValue = mailLink.getAttribute("data-email") || "Z.Games0@yandex.ru";
+    var isMobile =
+      window.matchMedia("(pointer: coarse)").matches ||
+      /Android|iPhone|iPad|iPod|Mobile/i.test(navigator.userAgent || "");
+
+    mailLink.addEventListener("click", function (event) {
+      // На компьютере не отдаём клик «пустому» mailto — просто копируем и
+      // показываем статус. На телефоне ссылка открывает почтовое приложение.
+      if (!isMobile) event.preventDefault();
+
+      var done = function (ok) {
+        mailStatus.classList.toggle("is-error", !ok);
+        mailStatus.textContent = ok
+          ? "Почта скопирована: " + mailValue + ". Адрес можно вставить в письмо."
+          : "Не удалось скопировать автоматически. Адрес: " + mailValue;
+        mailStatus.hidden = false;
+      };
+
+      copyText(mailValue).then(done, function () {
+        done(false);
+      });
     });
   }
 

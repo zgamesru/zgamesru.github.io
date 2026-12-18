@@ -78,14 +78,13 @@
   <header class="s-site-header" id="sSiteHeader">
     <div class="s-container s-header__inner">
       <a class="s-brand" href="../" aria-label="ZGames — сайт студии">
-        <img src="assets/zgames-mark.webp" width="80" height="78" alt="">
+        <img src="assets/zgames-mark.webp" width="80" height="80" alt="">
         <span class="s-brand__text"><strong><b>Z</b>Games</strong><small>game studio</small></span>
       </a>
       <span class="s-header__divider" aria-hidden="true"></span>
       <span class="s-header__project">Синева<small>в разработке</small></span>
       <nav class="s-nav" aria-label="Навигация по странице">
         <a href="#about">Об игре</a>
-        <a href="#shots">Кадры</a>
         <a href="#status">Статус</a>
       </nav>
       <a class="s-header__back" href="../" aria-label="На сайт студии ZGames">
@@ -110,7 +109,6 @@
           </div>
           <div class="s-hero__actions s-reveal">
             <a class="s-btn s-btn--ice" href="#about">Узнать о мире <svg width="16" height="16" aria-hidden="true"><path d="M8 2.5v11M3 8.5l5 5 5-5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
-            <a class="s-btn s-btn--ghost" href="#shots">Первые кадры <svg width="16" height="16" aria-hidden="true"><path d="M2 8h11M9 3l5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
           </div>
         </div>
 
@@ -165,8 +163,12 @@
       </div>
     </section>
 
-    <!-- ===================================================== SHOTS -->
-    <section class="s-section s-shots" id="shots" aria-labelledby="shotsTitle">
+    <!-- ===================================================== SHOTS
+         ВРЕМЕННО СКРЫТО: кадры из прототипа пока не показываем.
+         Когда кадры будут готовы — убрать hidden у section#shots, вернуть
+         пункт «Кадры» в шапку и кнопку «Первые кадры» в hero, а разделу
+         «Статус» вернуть номер 03. -->
+    <section class="s-section s-shots" id="shots" aria-labelledby="shotsTitle" hidden>
       <div class="s-container">
         <header class="s-head s-head--row s-reveal">
           <div>
@@ -208,16 +210,19 @@
     </section>
 
     <!-- ===================================================== STATUS -->
+    <!-- Статус — раздел 02, пока «Из разработки» скрыт. -->
     <section class="s-section s-status" id="status" aria-labelledby="statusTitle">
       <div class="s-container s-status__grid">
         <div class="s-status__copy s-reveal">
-          <p class="s-eyebrow"><span class="s-eyebrow__num">03</span><span class="s-eyebrow__sep">—</span> Статус</p>
+          <p class="s-eyebrow"><span class="s-eyebrow__num">02</span><span class="s-eyebrow__sep">—</span> Статус</p>
           <h2 class="s-h2" id="statusTitle">Игра<br><em>в разработке</em></h2>
           <p class="s-status__lead">Мы делаем «Синеву» не спеша: собираем мир, главы и атмосферу. Публичной даты релиза пока нет. Как только появится страница в RuStore, мы обязательно добавим её сюда и на сайт ZGames.</p>
           <div class="s-status__actions">
-            <a class="s-btn s-btn--ice" href="mailto:Z.Games0@yandex.ru?subject=%D0%A1%D0%B8%D0%BD%D0%B5%D0%B2%D0%B0">Написать разработчику <svg width="16" height="16" aria-hidden="true"><path d="M2 8h11M9 3l5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+            <a class="s-btn s-btn--ice" id="sMailBtn" href="mailto:Z.Games0@yandex.ru?subject=%D0%A1%D0%B8%D0%BD%D0%B5%D0%B2%D0%B0" data-mailto data-email="Z.Games0@yandex.ru">Написать разработчику <svg width="16" height="16" aria-hidden="true"><path d="M2 8h11M9 3l5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+            <a class="s-btn s-btn--ghost" href="https://www.rustore.ru/catalog/developer/knq2dt" target="_blank" rel="noopener noreferrer">ZGames в RuStore <svg width="16" height="16" aria-hidden="true"><path d="M4.5 11.5l7-7M5 4.5h6.5V11" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
             <a class="s-btn s-btn--ghost" href="../">На сайт ZGames <svg width="16" height="16" aria-hidden="true"><path d="M4.5 11.5l7-7M5 4.5h6.5V11" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
           </div>
+          <p class="s-mail-status" id="sMailStatus" role="status" aria-live="polite" hidden></p>
         </div>
 
         <div class="s-progress-card s-reveal">
@@ -243,10 +248,14 @@
       <div class="s-footer__top">
         <div class="s-footer__brand">
           <a class="s-brand" href="../" aria-label="ZGames — сайт студии">
-            <img src="assets/zgames-mark.webp" width="80" height="78" alt="">
+            <img src="assets/zgames-mark.webp" width="80" height="80" alt="">
             <span class="s-brand__text"><strong><b>Z</b>Games</strong><small>game studio</small></span>
           </a>
           <p>Независимая игровая студия. Делаем атмосферные игры для Android.</p>
+          <div class="s-footer__socials" aria-label="ZGames в социальных сетях и RuStore">
+            <a href="https://www.instagram.com/z.games0?avpt=MXNydzdwYXFrZzZzcQ==" target="_blank" rel="noopener noreferrer">Instagram <svg width="12" height="12" viewBox="0 0 16 16" aria-hidden="true"><path d="M4.5 11.5l7-7M5 4.5h6.5V11" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+            <a href="https://www.rustore.ru/catalog/developer/knq2dt" target="_blank" rel="noopener noreferrer">RuStore <svg width="12" height="12" viewBox="0 0 16 16" aria-hidden="true"><path d="M4.5 11.5l7-7M5 4.5h6.5V11" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+          </div>
         </div>
         <nav class="s-footer__nav" aria-label="Ссылки ZGames и документы">
           <a href="../">Сайт студии <svg width="12" height="12" viewBox="0 0 16 16" aria-hidden="true"><path d="M4.5 11.5l7-7M5 4.5h6.5V11" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
