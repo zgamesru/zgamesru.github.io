@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://zgamesru.github.io/SafeZoneRunner2.5D/sitemap.xml
