@@ -82,7 +82,7 @@ sineva/
 
 Старые адреса политики (`/SafeZoneRunner2.5D/privacy_policy.html`, `consent_analytics.html`, `consent_ads.html`) **не переносились и не менялись** — на них ссылается приложение. В подвале сайта игры добавлена ссылка на студию ZGames.
 
-Соцсети: добавлен **Instagram** — https://www.instagram.com/z.games0?avpt=MXNydzdwYXFrZzZzcQ== (контакты, мобильное меню, подвал сайта студии, подвал «Синевы», JSON-LD `sameAs`).
+Соцсети: **Instagram** — https://www.instagram.com/zgamesru/ (контакты, мобильное меню, подвал сайта студии, подвал «Синевы», JSON-LD `sameAs`); добавлены **ВКонтакте** https://vk.ru/zgamesru, **YouTube** https://www.youtube.com/@zgames-ru, **Telegram** https://t.me/zgamesru (контакты, подвал, JSON-LD). Username Instagram изменён владельцем 21.12.2026 с @z.games0 на @zgamesru.
 
 ### «Синева»
 
@@ -149,7 +149,7 @@ python -m http.server 4180 --bind 127.0.0.1 --directory "D:\IT\ZGames\site"
 
 Общие ссылки сейчас продублированы в разметке (без сборщика). При смене почты, RuStore-адреса или ника GitHub ищите по:
 
-`Z.Games0@yandex.ru`, `catalog/developer/knq2dt`, `catalog/app/com.zgames.safezonerunner` (только на сайте Safe Zone Runner), `instagram.com/z.games0`, `github.com/zgamesru`, `zgamesru.github.io`.
+`Z.Games0@yandex.ru`, `catalog/developer/knq2dt`, `catalog/app/com.zgames.safezonerunner` (только на сайте Safe Zone Runner), `instagram.com/zgamesru`, `vk.ru/zgamesru`, `youtube.com/@zgames-ru`, `t.me/zgamesru`, `github.com/zgamesru`, `zgamesru.github.io`.
 
 ### 5. Правки дизайна
 
