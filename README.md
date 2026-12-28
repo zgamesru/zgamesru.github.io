@@ -14,12 +14,32 @@
 | Политика сайта ZGames | https://zgamesru.github.io/privacy.html | этот репозиторий |
 | Заглушка игры «Синева» | https://zgamesru.github.io/sineva/ | этот репозиторий, папка `sineva/` |
 | Документы «Синевы» (пока заглушка) | https://zgamesru.github.io/sineva/privacy.html | этот репозиторий |
-| Safe Zone Runner — сайт игры | https://zgamesru.github.io/SafeZoneRunner2.5D/ | отдельный репозиторий `zgamesru/SafeZoneRunner2.5D`, ветка `gh-pages` |
+| Safe Zone Runner — сайт игры | https://zgamesru.github.io/SafeZoneRunner2.5D/ | папка `SafeZoneRunner2.5D/` этого репозитория (ветка `main`) |
 | Документы Safe Zone Runner | https://zgamesru.github.io/SafeZoneRunner2.5D/legal.html | там же; старые URL политики и согласий сохранены |
 | Профиль студии ZGames в RuStore | https://www.rustore.ru/catalog/developer/knq2dt | RuStore; сюда ведут все RuStore-кнопки на сайте студии и на заглушке «Синевы» |
 | Карточка Safe Zone Runner в RuStore | https://www.rustore.ru/catalog/app/com.zgames.safezonerunner | RuStore; прямая ссылка оставлена только на сайте Safe Zone Runner |
 
 Почему «Синева» лежит в корневом репозитории: имя `zgamesru/Sineva` уже занято приватным Unity-проектом игры, а красивый адрес `/sineva/` получается без отдельного репозитория и без коллизий. Папка `sineva/` полностью автономна (свои стили, скрипт, шрифты, картинки, манифест) — когда понадобится отдельный репозиторий или домен, её можно перенести целиком и поменять ссылки в корне.
+
+## Официальные площадки ZGames
+
+Источник — `D:\IT\ZGames\marketing\ZGames\Marketing\SafeZoneRunner\00_Source\PROFILES_REGISTRY.md` (обновлён 21.12.2026) и данные Workdesk/Studio по TikTok и Threads (подключены 26.12.2026).
+
+| Площадка | Официальная ссылка |
+|---|---|
+| Instagram | https://www.instagram.com/zgamesru/ |
+| ВКонтакте | https://vk.ru/zgamesru |
+| YouTube | https://www.youtube.com/@zgames-ru |
+| Telegram | https://t.me/zgamesru |
+| TikTok | https://www.tiktok.com/@zgamesru |
+| Threads | https://www.threads.com/@zgamesru |
+| RuStore (профиль студии) | https://www.rustore.ru/catalog/developer/knq2dt |
+
+**Почему ссылки оставлены.** На 28.12.2026 в России запрещена реклама на заблокированных ресурсах (в Instagram — с 01.09.2025; для Telegram и YouTube переходный период заканчивается 01.01.2027), но справочные ссылки на собственные официальные страницы и информирование о своей деятельности не запрещены. На сайте это нейтральные контакты в подвалах и контактном блоке, без рекламных призывов; Instagram и Threads сопровождаются примечанием о Meta Platforms Inc. Это практический разбор, а не юридическое заключение.
+
+Источники: [Т—Ж о запрете рекламы в Instagram и на заблокированных сайтах](https://t-j.ru/ads-ban/), [Т—Ж о рекламе в Telegram и YouTube с 01.01.2027](https://t-j.ru/telegram-youtube-ads/), [PPT.ru об Instagram в 2026 году](https://ppt.ru/columns/advokat-pro-biznes/kak-razmeshchat-kontent-v-instagram-v-2026-godu), внутренний [аудит рекламных рисков](../marketing/ZGames/Marketing/SafeZoneRunner/08_Final_Report/advertising_compliance_audit_2026-12-25.md).
+
+Примечание: Instagram и Threads принадлежат Meta Platforms Inc., деятельность которой признана экстремистской и запрещена на территории Российской Федерации.
 
 ---
 
@@ -41,6 +61,10 @@ site/
 │  ├─ sineva/              — cover.webp (логотип-обложка) для карточки «Синевы» в играх ZGames
 │  └─ fonts/               — Oswald 600/700, Golos Text 500/600 + OFL-лицензии
 ├─ sineva/                 — автономный мини-сайт «Синевы» (см. ниже)
+├─ SafeZoneRunner2.5D/     — лендинг Safe Zone Runner и его документы (тот же репозиторий, ветка main)
+├─ SafeZoneRunner-YandexGames/ — отдельные документы версии для Yandex Games
+├─ go/                     — UTM-редиректы для соцсетей и партнёров
+├─ app-ads.txt             — файл для рекламных сетей
 ├─ tools/
 │  ├─ prepare_assets.py    — сборка WebP, иконок и favicon из исходников
 │  ├─ render_og.py         — рендер OG-обложек 1200×630 через headless Chrome
@@ -76,13 +100,13 @@ sineva/
 
 ### Safe Zone Runner
 
-Карточка ведёт на отдельный сайт игры (`SafeZoneRunner2.5D/`), кнопка «Все игры в RuStore» — на профиль студии в RuStore (`catalog/developer/knq2dt`), ссылка «Документы» — на `SafeZoneRunner2.5D/legal.html`. Изображение карточки — ключевой арт Safe Zone Runner (не скриншот).
+Карточка ведёт на сайт игры (`SafeZoneRunner2.5D/` в этом же репозитории), кнопка «Все игры в RuStore» — на профиль студии в RuStore (`catalog/developer/knq2dt`), ссылка «Документы» — на `SafeZoneRunner2.5D/legal.html`. Изображение карточки — ключевой арт Safe Zone Runner (не скриншот).
 
-Все RuStore-ссылки на сайте студии (карточка, контакты, подвал, JSON-LD) ведут на профиль студии. Прямая ссылка на карточку приложения `com.zgames.safezonerunner` осталась только на самом сайте Safe Zone Runner — его лендинг в этом репозитории не лежит и не менялся.
+Все RuStore-ссылки на сайте студии (карточка, контакты, подвал, JSON-LD) ведут на профиль студии. На самом лендинге Safe Zone Runner (`SafeZoneRunner2.5D/index.html`) RuStore-ссылки по-прежнему ведут на карточку игры `com.zgames.safezonerunner`; его подвал дополнен блоком «Соцсети» и ссылкой «Студия ZGames», примечанием о Meta и обновлённым JSON-LD.
 
 Старые адреса политики (`/SafeZoneRunner2.5D/privacy_policy.html`, `consent_analytics.html`, `consent_ads.html`) **не переносились и не менялись** — на них ссылается приложение. В подвале сайта игры добавлена ссылка на студию ZGames.
 
-Соцсети: **Instagram** — https://www.instagram.com/zgamesru/ (контакты, мобильное меню, подвал сайта студии, подвал «Синевы», JSON-LD `sameAs`); добавлены **ВКонтакте** https://vk.ru/zgamesru, **YouTube** https://www.youtube.com/@zgames-ru, **Telegram** https://t.me/zgamesru (контакты, подвал, JSON-LD). Username Instagram изменён владельцем 21.12.2026 с @z.games0 на @zgamesru.
+Соцсети и площадки: на сайте студии — все шесть соцсетей в контактах, мобильном меню, отдельной колонке подвала и JSON-LD `sameAs`; на «Синеве» — все шесть и RuStore в подвале и издателе JSON-LD; на лендинге Safe Zone Runner — все шесть в новой колонке «Соцсети» подвала и в `publisher.sameAs` JSON-LD. Instagram (`@zgamesru`) и Threads помечены примечанием о Meta в подвалах и политиках.
 
 ### «Синева»
 
@@ -105,7 +129,7 @@ sineva/
 
 - `privacy.html` — политика **сайта** ZGames: сайт информационный, без cookie, аналитики, форм и трекеров; описана обработка писем на `Z.Games0@yandex.ru` и технических данных GitHub Pages.
 - `sineva/privacy.html` — политика **игры «Синева»** на время разработки (сайт-заглушка + будущее приложение).
-- Документы Safe Zone Runner не дублируются в корне — только ссылки на отдельный сайт игры.
+- Документы Safe Zone Runner лежат в `SafeZoneRunner2.5D/` (политика, согласия, `legal.html`); ссылки на них — в подвале и на странице игры.
 
 ---
 
@@ -117,7 +141,7 @@ python -m http.server 4180 --bind 127.0.0.1 --directory "D:\IT\ZGames\site"
 
 Открыть: http://127.0.0.1:4180/ и http://127.0.0.1:4180/sineva/
 
-Локально не будут открываться только межпроектные ссылки `/SafeZoneRunner2.5D/...` — они живут в отдельном репозитории и проверяются на GitHub Pages. Все остальные страницы, стили, скрипты и ассеты работают без сборщика и внешних запросов.
+Локально открываются все страницы сайта, включая `/SafeZoneRunner2.5D/` и `/sineva/`: стили, скрипты и ассеты работают без сборщика. Внешние ссылки на соцсети и RuStore требуют интернет-доступа и проверяются отдельно.
 
 ---
 
@@ -149,7 +173,7 @@ python -m http.server 4180 --bind 127.0.0.1 --directory "D:\IT\ZGames\site"
 
 Общие ссылки сейчас продублированы в разметке (без сборщика). При смене почты, RuStore-адреса или ника GitHub ищите по:
 
-`Z.Games0@yandex.ru`, `catalog/developer/knq2dt`, `catalog/app/com.zgames.safezonerunner` (только на сайте Safe Zone Runner), `instagram.com/zgamesru`, `vk.ru/zgamesru`, `youtube.com/@zgames-ru`, `t.me/zgamesru`, `github.com/zgamesru`, `zgamesru.github.io`.
+`Z.Games0@yandex.ru`, `catalog/developer/knq2dt`, `catalog/app/com.zgames.safezonerunner` (только на сайте Safe Zone Runner), `instagram.com/zgamesru`, `threads.com/@zgamesru`, `vk.ru/zgamesru`, `youtube.com/@zgames-ru`, `t.me/zgamesru`, `tiktok.com/@zgamesru`, `github.com/zgamesru`, `zgamesru.github.io`.
 
 ### 5. Правки дизайна
 
@@ -186,11 +210,12 @@ python -X utf8 "D:\IT\ZGames\site\tools\render_og.py"
 - Все страницы и ассеты отдают 200; изображения загружаются, битых нет.
 - Изображения не растягиваются: обложки и иконки сохраняют пропорции (включая квадратные логотипы 80×80); проверка `object-fit: fill` + сравнение отношения сторон — без расхождений.
 - Горизонтального переполнения нет на ширинах 320–1920 px; на 320 px заголовки и кнопки перестраиваются.
-- Интерактив: мобильное меню (фокус, `inert`, `Esc`, возврат фокуса, Instagram в подвале меню), копирование e-mail с тостом, scrollspy, reveal, параллакс обложек.
+- Интерактив: мобильное меню (фокус, `inert`, `Esc`, возврат фокуса, шесть соцсетей и RuStore в подвале меню), копирование e-mail с тостом, scrollspy, reveal, параллакс обложек.
 - Кнопка «Написать разработчику» на десктопе копирует почту и показывает подтверждение; на телефоне `mailto:` остаётся обычной ссылкой и открывает почтовое приложение.
 - «Синева»: скрытый раздел кадров не отображается, не занимает место и не загружает скриншоты (включая lightbox); в видимой части нет «Кадров», «Первых кадров» и упоминаний съёмки; статус — `02`; три кнопки статуса помещаются в строку на десктопе и стопкой на телефоне.
 - Все RuStore-ссылки на сайте студии и «Синеве» ведут на `catalog/developer/knq2dt`; на сайте Safe Zone Runner ссылка на карточку приложения не менялась.
-- Instagram присутствует в контактах, мобильном меню, подвале и `sameAs`; оба логотипа на сайте — «Игровой мир в круге».
+- Все шесть площадок (Instagram, ВКонтакте, YouTube, Telegram, TikTok, Threads) присутствуют на сайте студии в контактах, мобильном меню, колонке «Соцсети» подвала и `sameAs`; Instagram и Threads сопровождаются примечанием о Meta. На «Синеве» шесть соцсетей и RuStore — в подвале и `publisher.sameAs`; на Safe Zone Runner — новая колонка «Соцсети» в подвале и `publisher.sameAs`.
+- Внешние ссылки проверены 28.12.2026: Instagram — 200 (редирект на страницу входа), ВКонтакте, YouTube, Telegram, TikTok, RuStore и GitHub — 200; Threads — HTTP 429 (ограничение сервиса, URL взят из официального Workdesk/Studio).
 - `prefers-reduced-motion`: анимации отключаются, контент остаётся видимым.
 - Проверены `privacy.html`, `sineva/privacy.html`, `404.html` (включая 404 на вложенном пути), `robots.txt`, `sitemap.xml`, `site.webmanifest`.
 - OG-обложки 1200×630 проверены визуально; JSON-LD валиден.
@@ -199,7 +224,7 @@ python -X utf8 "D:\IT\ZGames\site\tools\render_og.py"
 
 ## Публикация
 
-Корневой сайт — это **user site** GitHub Pages в репозитории `zgamesru/zgamesru.github.io` (ветка `main`). Он автоматически публикуется в корень `https://zgamesru.github.io/`, поэтому не переименовывайте репозиторий. Safe Zone Runner остаётся отдельным project site в `zgamesru/SafeZoneRunner2.5D` (ветка `gh-pages`) и не затрагивается.
+Корневой сайт — это **user site** GitHub Pages в репозитории `zgamesru/zgamesru.github.io` (ветка `main`). Он автоматически публикуется в корень `https://zgamesru.github.io/`, поэтому не переименовывайте репозиторий. В этом же репозитории лежат `sineva/`, `SafeZoneRunner2.5D/`, `SafeZoneRunner-YandexGames/` и `go/`.
 
 Обновление:
 
@@ -212,7 +237,7 @@ git push origin main
 
 После отправки дайте GitHub Pages 1–2 минуты; проверьте `https://zgamesru.github.io/?v=...` с очисткой кэша (`Ctrl+F5`). Если менялись только страницы, достаточно обычного обновления; старые версии `styles.css`/`script.js` можно сбросить параметром `?v=YYYYMMDD` в `index.html`, как это сделано на сайте Safe Zone Runner.
 
-> **Не удаляйте** `privacy.html`, `sineva/privacy.html` и почту `Z.Games0@yandex.ru` без замены: на политику сайта ссылается подвал, на документы — карточки и приложение. Старые URL документов Safe Zone Runner (`/SafeZoneRunner2.5D/privacy_policy.html`, `/consent_analytics.html`, `/consent_ads.html`) живут в отдельном репозитории и должны оставаться доступными.
+> **Не удаляйте** `privacy.html`, `sineva/privacy.html` и почту `Z.Games0@yandex.ru` без замены: на политику сайта ссылается подвал, на документы — карточки и приложение. Старые URL документов Safe Zone Runner (`/SafeZoneRunner2.5D/privacy_policy.html`, `/consent_analytics.html`, `/consent_ads.html`) лежат в `SafeZoneRunner2.5D/` этого репозитория и должны оставаться доступными.
 
 Проверка после деплоя:
 
